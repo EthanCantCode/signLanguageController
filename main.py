@@ -58,10 +58,6 @@ with HandLandmarker.create_from_options(options) as landmarker:
         print(result.hand_landmarks)
 
         cv2.circle(img, (350, 300), 60, (0, 0, 250), 1)
-
-
-
-
         
         cv2.imshow('Camera', frame)
 
